@@ -11,8 +11,8 @@ title: 🎁 Christmas Wish List
 
 ## 👕 Immich & Home Assistant Merch
 * **Immich Merch**
-  * Stacked Logo Organic T-Shirt — **Size Medium** *(Dark Heather Grey, Dark Heather Blue, or French Navy)*
-  * Landscape Stickers
+  * [Stacked Logo Organic T-Shirt](https://futo.store/en-cad/products/stacked-logo-organic-t-shirt) — **Size Medium** *(Dark Heather Grey, Dark Heather Blue, or French Navy)*
+  * [Landscape Stickers] (https://futo.store/en-cad/products/landscape-stickers)
 * **Home Assistant Merch**
   * Denim Blue Home Assistant Zip Hoodie — **Size Medium**
   * Black Open Home Foundation Hoodie — **Size Medium**

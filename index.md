@@ -1,8 +1,7 @@
 ---
-title: Christmas Wish List
+title: 🎁 Christmas Wish List
 ---
 
-# 🎁 Christmas Wish List
 *Last updated: {{ site.time | date: "%B %d, %Y" }}*
 
 ---

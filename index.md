@@ -8,6 +8,7 @@ title: 🎁 Christmas Wish List
 
 ## 💻 Tech
 * **Solid Streaming Microphone**
+* ** Behringer - UCA222 U-Control Interface** Digital to analog and vice versa converter so I can stream music to speakers but also broadcast vinyl records. [Can be found on amazon](https://www.amazon.ca/dp/B0023BYDHK)
 
 ## 👕 Immich & Home Assistant Merch
 * **Immich Merch**
